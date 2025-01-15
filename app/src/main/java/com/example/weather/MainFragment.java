@@ -23,18 +23,18 @@ public class MainFragment extends Fragment {
     @Override
     public View onCreateView(@NonNull LayoutInflater inflater, @Nullable ViewGroup container, @Nullable Bundle savedInstanceState) {
         View view = inflater.inflate(R.layout.fragment_main,container,false);
-        bottomSheetLayout = view.findViewById(R.id.bottomSheet_layout);
+//        bottomSheetLayout = view.findViewById(R.id.bottomSheet_layout);
 
-        applyBlurEffect();
+//        applyBlurEffect();
         return view;
     }
 
-    private void applyBlurEffect() {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S){
-            bottomSheetLayout.setRenderEffect(RenderEffect.createBlurEffect(20f,20f, Shader.TileMode.CLAMP));
-
-        }else {
-
-        }
-    }
+//    private void applyBlurEffect() {
+//        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S){
+//            bottomSheetLayout.setRenderEffect(RenderEffect.createBlurEffect(20f,20f, Shader.TileMode.CLAMP));
+//
+//        }else {
+//
+//        }
+//    }
 }
